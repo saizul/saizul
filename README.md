@@ -53,6 +53,11 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**nextjs-react-skills**](https://github.com/saizul/nextjs-react-skills) | Agent Skills for Next.js and React: App Router patterns, SEO metadata, Server Action security, performance, a11y, self-hosting | Skills |
+| [**sql-database-skills**](https://github.com/saizul/sql-database-skills) | Agent Skills for PostgreSQL and MySQL: query lint, EXPLAIN analysis, index advice, safe migrations, slow logs, backups | Skills |
+| [**testing-qa-skills**](https://github.com/saizul/testing-qa-skills) | Agent Skills for tests: plans, unit tests, flaky test triage, diff coverage, Playwright, contract tests, CI sharding | Skills |
+| [**security-audit-skills**](https://github.com/saizul/security-audit-skills) | Defensive AppSec Agent Skills: secrets scan, dependency audit, OWASP 2025, threat modeling, headers, Dockerfile lint | Skills |
+| [**bangla-localization-skills**](https://github.com/saizul/bangla-localization-skills) | Agent Skills for Bangla + English software: translation checks, i18n extraction, BDT and Bangla dates, typography, Unicode | Skills |
 | [**wordpress-dev-skills**](https://github.com/saizul/wordpress-dev-skills) | Agent Skills for WordPress devs: plugin scaffold, security scanner, WP-CLI, performance, blocks, WooCommerce HPOS | Skills |
 | [**seo-audit-skills**](https://github.com/saizul/seo-audit-skills) | Agent Skills for SEO: technical audit, on-page score, schema, robots/sitemaps, hreflang, CWV, llms.txt, redirects | Skills |
 | [**vps-devops-skills**](https://github.com/saizul/vps-devops-skills) | Agent Skills for Linux servers: hardening audit, nginx/compose review, backups, incident triage, logs, TLS | Skills |
