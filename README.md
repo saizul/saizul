@@ -53,6 +53,11 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**n8n-automation-skills**](https://github.com/saizul/n8n-automation-skills) | Agent Skills for n8n: workflow lint, error handling, webhook HMAC security, expression checks, queue-mode self-hosting, docs | Skills |
+| [**ai-agent-builder-skills**](https://github.com/saizul/ai-agent-builder-skills) | Vendor-neutral Agent Skills for building AI agents: scoping, tool schema lint, prompt review, RAG, evals, guardrails, cost | Skills |
+| [**ecommerce-store-skills**](https://github.com/saizul/ecommerce-store-skills) | Agent Skills for WooCommerce and Shopify: feed validation, product schema, checkout CRO, order cleanup, reorder points, COD risk | Skills |
+| [**email-deliverability-skills**](https://github.com/saizul/email-deliverability-skills) | Agent Skills for inbox placement: SPF/DKIM/DMARC audit, DMARC reports, bounces, template lint, list hygiene, warm-up | Skills |
+| [**laravel-php-skills**](https://github.com/saizul/laravel-php-skills) | Agent Skills for Laravel: security scan, N+1 detection, migration safety, queues, testing, PHPStan, VPS deploys | Skills |
 | [**nextjs-react-skills**](https://github.com/saizul/nextjs-react-skills) | Agent Skills for Next.js and React: App Router patterns, SEO metadata, Server Action security, performance, a11y, self-hosting | Skills |
 | [**sql-database-skills**](https://github.com/saizul/sql-database-skills) | Agent Skills for PostgreSQL and MySQL: query lint, EXPLAIN analysis, index advice, safe migrations, slow logs, backups | Skills |
 | [**testing-qa-skills**](https://github.com/saizul/testing-qa-skills) | Agent Skills for tests: plans, unit tests, flaky test triage, diff coverage, Playwright, contract tests, CI sharding | Skills |
