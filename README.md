@@ -53,6 +53,11 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**github-actions-skills**](https://github.com/saizul/github-actions-skills) | Agent Skills for GitHub Actions: security audit, wasted-minute analysis, reusable workflows, releases, OIDC, SHA pinning | Skills |
+| [**accessibility-a11y-skills**](https://github.com/saizul/accessibility-a11y-skills) | Agent Skills for WCAG 2.2 AA: HTML audit, colour contrast, ARIA lint, keyboard and focus, accessible forms, statements | Skills |
+| [**content-marketing-skills**](https://github.com/saizul/content-marketing-skills) | Agent Skills for content: editorial calendars, SEO blog scoring, LinkedIn posts, internal links, headlines, content decay | Skills |
+| [**data-analytics-skills**](https://github.com/saizul/data-analytics-skills) | Agent Skills for CSV analytics: profiling, cleaning (Bangla digits), KPIs, cohorts, sales reports, GA4, A/B tests, anomalies | Skills |
+| [**mobile-app-skills**](https://github.com/saizul/mobile-app-skills) | Agent Skills for Flutter and React Native: store listings, manifest and plist audits, release preflight, crashes, app size | Skills |
 | [**n8n-automation-skills**](https://github.com/saizul/n8n-automation-skills) | Agent Skills for n8n: workflow lint, error handling, webhook HMAC security, expression checks, queue-mode self-hosting, docs | Skills |
 | [**ai-agent-builder-skills**](https://github.com/saizul/ai-agent-builder-skills) | Vendor-neutral Agent Skills for building AI agents: scoping, tool schema lint, prompt review, RAG, evals, guardrails, cost | Skills |
 | [**ecommerce-store-skills**](https://github.com/saizul/ecommerce-store-skills) | Agent Skills for WooCommerce and Shopify: feed validation, product schema, checkout CRO, order cleanup, reorder points, COD risk | Skills |
