@@ -53,6 +53,11 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**bd-business-integrations-skills**](https://github.com/saizul/bd-business-integrations-skills) | Agent Skills for Bangladeshi services: bKash, Nagad, SSLCommerz, couriers and COD, SMS/OTP, +880 phones, Mushak-6.3 VAT | Skills |
+| [**python-dev-skills**](https://github.com/saizul/python-dev-skills) | Agent Skills for modern Python: pyproject packaging, typing, pytest smells, CLI design, dependency hygiene, profiling, scaffold | Skills |
+| [**docker-container-skills**](https://github.com/saizul/docker-container-skills) | Agent Skills for containers: Dockerfile linter, image size, .dockerignore, multi-arch, signals, Compose watch, runtime audit | Skills |
+| [**nodejs-backend-skills**](https://github.com/saizul/nodejs-backend-skills) | Agent Skills for Node.js backends: security review, npm audit triage, errors, pino and OpenTelemetry, env, BullMQ, deploys | Skills |
+| [**landing-page-cro-skills**](https://github.com/saizul/landing-page-cro-skills) | Agent Skills for CRO: landing page audit, headline scoring, CTA and lead form review, social proof, A/B test backlog, funnels | Skills |
 | [**github-actions-skills**](https://github.com/saizul/github-actions-skills) | Agent Skills for GitHub Actions: security audit, wasted-minute analysis, reusable workflows, releases, OIDC, SHA pinning | Skills |
 | [**accessibility-a11y-skills**](https://github.com/saizul/accessibility-a11y-skills) | Agent Skills for WCAG 2.2 AA: HTML audit, colour contrast, ARIA lint, keyboard and focus, accessible forms, statements | Skills |
 | [**content-marketing-skills**](https://github.com/saizul/content-marketing-skills) | Agent Skills for content: editorial calendars, SEO blog scoring, LinkedIn posts, internal links, headlines, content decay | Skills |
