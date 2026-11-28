@@ -53,6 +53,11 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**terraform-iac-skills**](https://github.com/saizul/terraform-iac-skills) | Agent Skills for Terraform/OpenTofu: plan review, HCL security scan, moved/import blocks, modules, version pinning, CI with OIDC | Skills |
+| [**git-workflow-skills**](https://github.com/saizul/git-workflow-skills) | Agent Skills for everyday Git: commit messages, PR descriptions, branch cleanup, safe rebase, conflicts, history secret scans, hooks | Skills |
+| [**observability-skills**](https://github.com/saizul/observability-skills) | Agent Skills for monitoring: Prometheus alert rules, PromQL, SLO error budgets, Grafana audit, log clustering, postmortems, OTel | Skills |
+| [**technical-docs-skills**](https://github.com/saizul/technical-docs-skills) | Agent Skills for developer docs: README scoring, link and anchor checks, API reference, changelog lint, ADRs, style lint, Diataxis | Skills |
+| [**bash-shell-skills**](https://github.com/saizul/bash-shell-skills) | Agent Skills for shell scripts: safety lint, POSIX portability, script templates with traps and locks, cron-safe jobs, dry-run file ops | Skills |
 | [**bd-business-integrations-skills**](https://github.com/saizul/bd-business-integrations-skills) | Agent Skills for Bangladeshi services: bKash, Nagad, SSLCommerz, couriers and COD, SMS/OTP, +880 phones, Mushak-6.3 VAT | Skills |
 | [**python-dev-skills**](https://github.com/saizul/python-dev-skills) | Agent Skills for modern Python: pyproject packaging, typing, pytest smells, CLI design, dependency hygiene, profiling, scaffold | Skills |
 | [**docker-container-skills**](https://github.com/saizul/docker-container-skills) | Agent Skills for containers: Dockerfile linter, image size, .dockerignore, multi-arch, signals, Compose watch, runtime audit | Skills |
