@@ -21,7 +21,6 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 - 📈 Technical SEO: Core Web Vitals, indexing, schema, content systems for 2 production blogs
 - ⚡ Automation: **n8n** workflows, WhatsApp/Messenger bots, AI agents for small businesses
 - 🎬 Motion design with code using **Remotion** + React
-- 🧩 Published WordPress plugin: **[Saizul QR Verify](https://github.com/saizul/qr-document-verification)** on the WordPress.org directory
 
 ### 🛠️ Tech stack
 
