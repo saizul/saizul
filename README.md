@@ -52,6 +52,11 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**kubernetes-skills**](https://github.com/saizul/kubernetes-skills) | Agent Skills for Kubernetes: offline manifest security lint, pod troubleshooting, resource sizing, Helm, rollouts, RBAC, Kustomize | Skills |
+| [**aws-cloud-skills**](https://github.com/saizul/aws-cloud-skills) | Agent Skills for AWS: IAM least privilege, S3 security, cost cuts, CloudWatch alarms, Lambda, security groups, CloudFormation/CDK | Skills |
+| [**web-performance-skills**](https://github.com/saizul/web-performance-skills) | Agent Skills for Core Web Vitals: Lighthouse triage, LCP/CLS/INP, images, caching, fonts, JS budgets, WordPress speed | Skills |
+| [**go-dev-skills**](https://github.com/saizul/go-dev-skills) | Agent Skills for Go: modules, error handling, table-driven tests, goroutine leaks, context, net/http, pprof, GoReleaser | Skills |
+| [**rust-dev-skills**](https://github.com/saizul/rust-dev-skills) | Agent Skills for Rust: Cargo workspaces, clippy CI, error handling, borrow checker, unsafe and tokio reviews, crates.io publishing | Skills |
 | [**terraform-iac-skills**](https://github.com/saizul/terraform-iac-skills) | Agent Skills for Terraform/OpenTofu: plan review, HCL security scan, moved/import blocks, modules, version pinning, CI with OIDC | Skills |
 | [**git-workflow-skills**](https://github.com/saizul/git-workflow-skills) | Agent Skills for everyday Git: commit messages, PR descriptions, branch cleanup, safe rebase, conflicts, history secret scans, hooks | Skills |
 | [**observability-skills**](https://github.com/saizul/observability-skills) | Agent Skills for monitoring: Prometheus alert rules, PromQL, SLO error budgets, Grafana audit, log clustering, postmortems, OTel | Skills |
