@@ -52,6 +52,11 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**nagad-payment-ts**](https://github.com/saizul/nagad-payment-ts) | Typed, zero-dependency Nagad payment gateway SDK: RSA-signed checkout, verified callbacks, payment verify, typed errors | TypeScript |
+| [**form-spam-shield**](https://github.com/saizul/form-spam-shield) | Stop contact-form spam without CAPTCHA: honeypot, HMAC timing token, content and email checks, Bangla-aware, Express/Next.js/Hono | TypeScript |
+| [**cron-heartbeat**](https://github.com/saizul/cron-heartbeat) | Self-hosted dead man's switch for cron jobs and backups: ping URLs, cron schedules, alerts to Telegram, email, Slack, Discord | Python |
+| [**wp-fleet**](https://github.com/saizul/wp-fleet) | Manage many WordPress sites over SSH + WP-CLI: inventory, update reports, safe canary updates with DB backup, health checks | Python |
+| [**gh-repo-janitor**](https://github.com/saizul/gh-repo-janitor) | Clean up GitHub clutter: merged/stale branches, stale PRs, old runs and artifacts, unused labels. Dry run by default, CLI + Action | Python |
 | [**kubernetes-skills**](https://github.com/saizul/kubernetes-skills) | Agent Skills for Kubernetes: offline manifest security lint, pod troubleshooting, resource sizing, Helm, rollouts, RBAC, Kustomize | Skills |
 | [**aws-cloud-skills**](https://github.com/saizul/aws-cloud-skills) | Agent Skills for AWS: IAM least privilege, S3 security, cost cuts, CloudWatch alarms, Lambda, security groups, CloudFormation/CDK | Skills |
 | [**web-performance-skills**](https://github.com/saizul/web-performance-skills) | Agent Skills for Core Web Vitals: Lighthouse triage, LCP/CLS/INP, images, caching, fonts, JS budgets, WordPress speed | Skills |
