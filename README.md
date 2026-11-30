@@ -52,6 +52,11 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**n8n-workflow-lint**](https://github.com/saizul/n8n-workflow-lint) | Lint exported n8n workflows before commit or import: hardcoded secrets, open webhooks, insecure HTTP nodes, orphan nodes; SARIF and Actions output | TypeScript |
+| [**cf-purge-on-deploy**](https://github.com/saizul/cf-purge-on-deploy) | Purge only what a deploy changed from the Cloudflare cache: git diff to URL rules, batched purge_cache, dry-run by default; CLI and GitHub Action | TypeScript |
+| [**htaccess-to-nginx**](https://github.com/saizul/htaccess-to-nginx) | Convert Apache/LiteSpeed .htaccess (WordPress, cPanel) into an nginx snippet with a converted/partial/unsupported report for VPS migrations | Python |
+| [**wp-readme-lint**](https://github.com/saizul/wp-readme-lint) | Lint a WordPress plugin before a WordPress.org release: readme.txt, plugin header, Stable tag vs Version, Requires and Text Domain cross-checks | Python |
+| [**security-txt-lint**](https://github.com/saizul/security-txt-lint) | Validate RFC 9116 security.txt files on disk or live domains: required fields, Expires, HTTPS, Canonical, PGP framing; generate valid files | Python |
 | [**nagad-payment-ts**](https://github.com/saizul/nagad-payment-ts) | Typed, zero-dependency Nagad payment gateway SDK: RSA-signed checkout, verified callbacks, payment verify, typed errors | TypeScript |
 | [**form-spam-shield**](https://github.com/saizul/form-spam-shield) | Stop contact-form spam without CAPTCHA: honeypot, HMAC timing token, content and email checks, Bangla-aware, Express/Next.js/Hono | TypeScript |
 | [**cron-heartbeat**](https://github.com/saizul/cron-heartbeat) | Self-hosted dead man's switch for cron jobs and backups: ping URLs, cron schedules, alerts to Telegram, email, Slack, Discord | Python |
