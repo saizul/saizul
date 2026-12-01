@@ -52,6 +52,14 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**changelog-lint**](https://github.com/saizul/changelog-lint) | Lint CHANGELOG.md against Keep a Changelog and SemVer: version order, dates, section names, compare links; extract release notes for CI; pre-commit hook | Python |
+| [**cidr-kit**](https://github.com/saizul/cidr-kit) | Merge, subtract, diff, split and check IP ranges for firewalls and allowlists; IPv4/IPv6; nginx, ufw and AWS output | Python |
+| [**conventional-bump**](https://github.com/saizul/conventional-bump) | Next SemVer version and grouped release notes from Conventional Commits; git log reader, 0.x rules, pre-releases, tag prefixes | Python |
+| [**csp-builder**](https://github.com/saizul/csp-builder) | Build Content-Security-Policy headers from TOML/JSON and lint weak policies; nginx, Apache, Caddy and meta output; merge policies | Python |
+| [**duration-kit**](https://github.com/saizul/duration-kit) | Strict, typed parser and formatter for human durations: 1h30m, PT15M, 01:30:00, 250us; argparse helper and CLI | Python |
+| [**voice-ai-agent-skills**](https://github.com/saizul/voice-ai-agent-skills) | Agent Skills for voice AI receptionists: prompt review (disclosure, emergencies, handoff), call intake validation, webhook duplicate and retry audits | Skills |
+| [**crm-integration-skills**](https://github.com/saizul/crm-integration-skills) | Agent Skills for CRM integrations: contact dedupe, property mapping tests, write-and-readback verification (HubSpot, Zoho and more) | Skills |
+| [**cloudflare-ops-skills**](https://github.com/saizul/cloudflare-ops-skills) | Agent Skills for Cloudflare: DNS zone audits after migrations, rule expression lint, safe HTML cache rules for WordPress | Skills |
 | [**n8n-workflow-lint**](https://github.com/saizul/n8n-workflow-lint) | Lint exported n8n workflows before commit or import: hardcoded secrets, open webhooks, insecure HTTP nodes, orphan nodes; SARIF and Actions output | TypeScript |
 | [**cf-purge-on-deploy**](https://github.com/saizul/cf-purge-on-deploy) | Purge only what a deploy changed from the Cloudflare cache: git diff to URL rules, batched purge_cache, dry-run by default; CLI and GitHub Action | TypeScript |
 | [**htaccess-to-nginx**](https://github.com/saizul/htaccess-to-nginx) | Convert Apache/LiteSpeed .htaccess (WordPress, cPanel) into an nginx snippet with a converted/partial/unsupported report for VPS migrations | Python |
