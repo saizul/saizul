@@ -52,6 +52,13 @@ I'm **Saizul Amin**, an **AI Agent Developer & Automation Engineer** from **Dhak
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**utm-kit**](https://github.com/saizul/utm-kit) | Build, check and strip UTM and ad click-ID parameters; catches capitals, spaces, duplicates and missing fields that split campaign reports | Python |
+| [**jsonld-lint**](https://github.com/saizul/jsonld-lint) | Offline JSON-LD linter for HTML: required fields for 20+ schema.org types, dates, prices, ratings, relative URLs, duplicate @id | Python |
+| [**img-alt-audit**](https://github.com/saizul/img-alt-audit) | Audit image alt text across a build folder: missing, file-name, generic and overlong alt, image-only links, duplicates | Python |
+| [**cache-header-lint**](https://github.com/saizul/cache-header-lint) | Lint HTTP caching headers from curl -I: conflicting directives, cookies in shared caches, asset and HTML TTLs, validators, Vary | Python |
+| [**heading-outline**](https://github.com/saizul/heading-outline) | Print and check the H1-H6 outline of HTML pages: missing or multiple H1, skipped levels, empty and duplicate headings | Python |
+| [**local-seo-skills**](https://github.com/saizul/local-seo-skills) | Agent Skills for local SEO: NAP consistency across listings, LocalBusiness schema checks, Google Business Profile audits | Skills |
+| [**ai-search-geo-skills**](https://github.com/saizul/ai-search-geo-skills) | Agent Skills for AI search (GEO): llms.txt lint, answer-ready content scoring, AI crawler access from robots.txt | Skills |
 | [**changelog-lint**](https://github.com/saizul/changelog-lint) | Lint CHANGELOG.md against Keep a Changelog and SemVer: version order, dates, section names, compare links; extract release notes for CI; pre-commit hook | Python |
 | [**cidr-kit**](https://github.com/saizul/cidr-kit) | Merge, subtract, diff, split and check IP ranges for firewalls and allowlists; IPv4/IPv6; nginx, ufw and AWS output | Python |
 | [**conventional-bump**](https://github.com/saizul/conventional-bump) | Next SemVer version and grouped release notes from Conventional Commits; git log reader, 0.x rules, pre-releases, tag prefixes | Python |
